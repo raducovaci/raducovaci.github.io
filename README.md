@@ -1,6 +1,6 @@
-# Radu N. Covaci - Personal Site
+# Radu Covaci - Personal Site
 
-Static GitHub Pages site for Radu N. Covaci, researcher at Epoch AI: benchmark reviews and personal takes, with the interactive CV as a secondary page.
+Static GitHub Pages site for Radu Covaci, researcher at Epoch AI: benchmark reviews and personal takes, with the interactive CV as a secondary page.
 
 Live site: https://raducovaci.github.io/
 
@@ -24,6 +24,7 @@ The home page is a bare-bones field notebook: a hand-drawn firefly meadow (ink a
 ## Public Documents
 
 - CV: `assets/docs/public/cv-en-radu-covaci.pdf`
+- Master's thesis: `assets/docs/public/masters-thesis-llm-social-features.pdf`
 - Bachelor's dissertation: `assets/docs/public/bachelor-thesis-predictive-brain.pdf`
 - ESCAN 2026 abstract: `assets/docs/public/fnirs-hyperscanning-abstract.pdf`
 
